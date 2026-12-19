@@ -1,33 +1,28 @@
 TANISHQ CHAUHAN — PORTFOLIO WEBSITE
 
-CONTENTS
-- index.html: the complete responsive portfolio website
-- assets/Tanishq_Chauhan_Resume.pdf: resume linked from the site
-- assets/lenskart-checkout-diagnostics.html: working dashboard demo linked from its case study
-- assets/case-studies/: selected supporting PDFs linked from project case studies
+This is a static portfolio website. It is not publicly hosted until you deploy it.
 
 PREVIEW LOCALLY
-1. Extract this folder.
-2. Open index.html in Chrome, Edge or Firefox.
-3. Keep the assets folder beside index.html so the resume, dashboard and PDFs open correctly.
+1. Extract this ZIP.
+2. Open tanishq-portfolio/index.html in Chrome, Edge or Firefox.
 
-PUBLISH FREE (GITHUB PAGES)
-1. Create a new public GitHub repository, e.g. tanishq-portfolio.
-2. Upload index.html and the complete assets folder to the repository root.
-3. In repository Settings > Pages, choose Deploy from a branch, select main and /(root), then Save.
-4. GitHub will provide a public website URL after deployment.
+PUBLISH WITH GITHUB PAGES
+1. Create a PUBLIC repository named: tanishkchauhan11-cpu.github.io
+2. Upload the CONTENTS of the tanishq-portfolio folder into the repository root.
+   index.html must be at the root, not inside another nested folder.
+3. Open Settings > Pages.
+4. Under Build and deployment, choose Deploy from a branch.
+5. Select branch main and folder /(root), then Save.
+6. Wait for the GitHub Pages build and use the Visit site link shown in Settings > Pages.
 
-PUBLISH FREE (NETLIFY DROP)
-1. Extract the ZIP.
-2. Open https://app.netlify.com/drop and drag the tanishq-portfolio folder onto the page.
-3. Netlify will publish a preview URL. You can rename the site in Site configuration.
+EXPECTED URL (only after successful deployment):
+https://tanishkchauhan11-cpu.github.io/
 
-BEFORE PUBLISHING
-- Add your LinkedIn profile URL to the contact links/navigation.
-- Confirm the PlanetSpark end date is September 2026 (this version uses Jun–Sep 2026 rather than the stale “Present” wording in one resume copy).
-- Confirm that all reported metrics are approved for public display and that no confidential client information is included.
-- Review the Figma prototype sharing permissions. Visitors may need to sign in if the files are restricted.
-- The Lenskart dashboard uses illustrative/sample data, not production Lenskart data.
-
-DESIGN
-Single-page editorial portfolio, dark olive/charcoal palette, acid-lime accent, responsive layout, project filters, interactive case-study modals, downloadable resume and supporting project artifacts.
+CONTENT NOTES
+- Lenskart diagnostic uses illustrative sample data, not Lenskart production data.
+- Noise Junior and BlinkMoney are independent product work/concepts.
+- Specialty coffee and construction chemicals are independent research using public sources.
+- Olist is public-dataset analysis.
+- Rewaysoft is presented as a team consulting/research project. The deck's sample pricing is explicitly illustrative; no seed-funding outcome is claimed on the portfolio page.
+- Aviation work is presented as research conducted in the IIM Mumbai context.
+- Confirm role dates and descriptions before public launch, especially roles with overlapping dates.
